@@ -2,6 +2,21 @@
 
 What changed in each version of Deadlock Companion. The app installs updates by itself.
 
+## 0.15.16
+
+- Selling: an item you bought in the last 5 minutes is never the one to sell, and a cheap item is sold before an
+  expensive one of similar value (selling loses half the price).
+- Model: knows how strong each hero is right now (all players' win rate on each hero before the match), so a
+  balance patch counts right away without training again.
+- Model: also learns the start of a match and long matches (minutes 3, 42 and 48), and that live data is 1 to 2
+  minutes behind.
+- Model: trains until it stops improving, with no fixed limit on rounds.
+- Model: its quality is now checked on the newest matches, which gives a more honest number.
+- Model: a small game update no longer marks it as old. Only a big balance patch does.
+- Training: the players' history is kept between trainings, so later trainings are faster. It also has its own
+  progress bar.
+- New in the Model tab: "Do the tips help you?" compares your matches where you followed the tips with the others.
+
 ## 0.15.15
 
 - In a match: your team's win chance from your trained model, with how reliable it is at that minute.
