@@ -2,6 +2,15 @@
 
 What changed in each version of Deadlock Companion. The app installs updates by itself.
 
+## 0.15.17
+
+- Roster suggestion: heroes you've played at least 5 times and win at least half on come first. Heroes with only
+  2 to 4 games are shown as "maybe" and get no priority.
+- Roster screen: your picks show up within a second or two, and a priority only counts after three matching
+  readings, so fewer wrong ones.
+- Stats: hero win rates, matchups and ban rates now come from all matches, ranked and unranked. Before, only
+  ranked matches counted. Item, ability order and lane stats use your rank when there are enough matches there.
+
 ## 0.15.16
 
 - Selling: an item you bought in the last 5 minutes is never the one to sell, and a cheap item is sold before an
